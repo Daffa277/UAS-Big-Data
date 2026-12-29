@@ -1,0 +1,6 @@
+Model,RMSE,MAE,R2,Turun RMSE vs Persistence (%)
+Persistence,1.824,1.437,-0.008,0.0
+Klimatologi,1.666,1.349,0.16,8.7
+Regresi Linear,1.547,1.236,0.275,15.2
+Random Forest,1.538,1.229,0.284,15.7
+LSTM,1.543,1.22,0.279,15.4
